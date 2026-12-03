@@ -9,6 +9,6 @@ public class Gerente extends Aprovador {
             return;
         }
 
-        encaminhar(despesa);
+        super.encaminhar(despesa);
     }
 }

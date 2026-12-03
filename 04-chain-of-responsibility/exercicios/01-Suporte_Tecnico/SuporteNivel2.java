@@ -4,7 +4,7 @@ public class SuporteNivel2 extends Suporte {
         if (nivel == 2) {
             System.out.println("Resolvido pelo suporte nivel 2");
         } else {
-            encaminhar(nivel);
+            super.encaminhar(nivel);
         }
     }
 }

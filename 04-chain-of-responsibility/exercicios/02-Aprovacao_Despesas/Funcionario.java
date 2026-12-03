@@ -9,6 +9,6 @@ public class Funcionario extends Aprovador {
             return;
         }
 
-        encaminhar(despesa);
+        super.encaminhar(despesa);
     }
 }

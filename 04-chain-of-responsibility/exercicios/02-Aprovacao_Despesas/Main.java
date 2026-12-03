@@ -4,8 +4,7 @@ public class Main {
         Aprovador gerente = new Gerente();
         Aprovador diretor = new Diretor();
         // fluxo será funcionario(1000) -> gerente(5000) -> diretor(SEM LIMITE)
-        funcionario.definirProximo(gerente);
-        gerente.definirProximo(diretor);
+        funcionario.definirProximo(gerente).definirProximo(diretor);
         // diretor é o último da cadeia, então não precisa definir próximo
 
         funcionario.aprovar(new Despesa("Material de escritorio", 500.00)); // aprovado pelo funcionario
